@@ -1,0 +1,32 @@
+[
+  {
+    "id": "a001",
+    "name": "Argola Athena Titânio",
+    "type": "orelha",
+    "material": "titanio",
+    "price": 139.9,
+    "images": ["assets/img/produtos/a001-1.jpg"],
+    "description": "Titânio grau implante, hipoalergênico. Espessura 0,8 mm.",
+    "highlight": true
+  },
+  {
+    "id": "a002",
+    "name": "Piercing Nariz Aço 316L",
+    "type": "nariz",
+    "material": "aco",
+    "price": 69.9,
+    "images": ["assets/img/produtos/a002-1.jpg"],
+    "description": "Aço cirúrgico 316L com acabamento polido.",
+    "highlight": true
+  },
+  {
+    "id": "a003",
+    "name": "Piercing Umbigo Ouro 18k",
+    "type": "umbigo",
+    "material": "ouro",
+    "price": 499.0,
+    "images": ["assets/img/produtos/a003-1.jpg"],
+    "description": "Ouro 18k com zircônia lapidada.",
+    "highlight": false
+  }
+]

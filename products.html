@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Catálogo — Athena Piercing</title>
+  <meta name="description" content="Catálogo de joias de body piercing da Athena Piercing.">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main class="catalog">
+    <aside class="filters">
+      <h2>Filtros</h2>
+      <label>Tipo
+        <select id="filter-type">
+          <option value="">Todos</option>
+          <option value="orelha">Orelha</option>
+          <option value="nariz">Nariz</option>
+          <option value="umbigo">Umbigo</option>
+          <option value="labio">Lábio</option>
+          <option value="tragus">Tragus</option>
+        </select>
+      </label>
+      <label>Material
+        <select id="filter-material">
+          <option value="">Todos</option>
+          <option value="aco">Aço cirúrgico</option>
+          <option value="titanio">Titânio</option>
+          <option value="ouro">Ouro</option>
+          <option value="prata">Prata</option>
+        </select>
+      </label>
+      <label>Preço
+        <input type="range" id="filter-price" min="0" max="1000" step="10" />
+        <span id="price-value">Até R$ 1000</span>
+      </label>
+    </aside>
+
+    <section class="product-grid" id="product-grid"></section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

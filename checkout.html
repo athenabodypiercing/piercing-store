@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Checkout — Athena Piercing</title>
+  <meta name="description" content="Checkout seguro — Athena Piercing.">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header id="site-header"></header>
+  <main class="checkout container">
+    <form id="checkout-form">
+      <h2>Dados do cliente</h2>
+      <div class="grid-2">
+        <input required name="nome" placeholder="Nome completo" />
+        <input required name="email" type="email" placeholder="E-mail" />
+        <input required name="cpf" placeholder="CPF" />
+        <input required name="telefone" placeholder="Telefone" />
+        <input required name="cep" placeholder="CEP" />
+        <input required name="endereco" placeholder="Endereço" />
+      </div>
+
+      <h2>Pagamento</h2>
+      <label><input type="radio" name="pay" value="pix" checked /> Pix</label>
+      <label><input type="radio" name="pay" value="cartao" /> Cartão</label>
+      <label><input type="radio" name="pay" value="boleto" /> Boleto</label>
+
+      <button class="btn btn-primary" type="submit">Pagar</button>
+      <p class="checkout-note">Pagamento simulado. Integração real via gateway (Mercado Pago, PagSeguro, etc.).</p>
+    </form>
+    <div id="checkout-result"></div>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
